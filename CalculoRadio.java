@@ -6,6 +6,9 @@ public class CalculoRadio {
         final double PI = 3.14;
         Scanner scanner = new Scanner(System.in);
 
+        System.out.println("Menú de calculo de Área de un circulo.");
+        System.out.println(" ");
+
         System.out.println("Escribe el valor del radio de tu circulo: ");
         float radio = scanner.nextFloat();
 
